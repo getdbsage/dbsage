@@ -1,0 +1,135 @@
+DBSage
+END USER LICENSE AGREEMENT (EULA)
+
+Copyright (c) 2026 the DBSage authors. All rights reserved.
+
+IMPORTANT: THIS IS A PREVIEW (BETA) RELEASE. IT MAY CONTAIN ERRORS AND IS NOT
+RECOMMENDED FOR PRODUCTION SYSTEMS. IF YOU USE IT IN PRODUCTION OR FOR
+COMMERCIAL PURPOSES, YOU DO SO ENTIRELY AT YOUR OWN RISK (SEE SECTION 1A).
+
+Please read this agreement carefully before installing or using DBSage
+("the Software"). By downloading, installing or using the Software, you agree
+to be bound by this agreement. If you do not agree, do not install or use the
+Software.
+
+1. LICENSE GRANT
+   The authors of DBSage ("the Licensor") grant you a non-exclusive,
+   non-transferable, revocable license to download, install and use the
+   Software, in object code form only, on computers that you own or control,
+   to monitor SQL Server instances that you are authorized to access. You may
+   use the Software for personal, internal business or commercial monitoring
+   purposes.
+
+1A. PREVIEW SOFTWARE; PRODUCTION USE AT YOUR OWN RISK
+   a) The Software is a preview (beta) release that is still being tested.
+      It may contain errors, may behave unexpectedly, and may change or be
+      withdrawn at any time without notice.
+   b) The Software is not recommended for production systems. The Licensor
+      recommends that you evaluate it first in a test environment.
+   c) If you choose to use the Software with production systems or for
+      commercial purposes, you do so entirely at your own risk. You alone are
+      responsible for:
+      - deciding whether the Software is suitable for your environment;
+      - any load, blocking, slowdown or other effect that its monitoring
+        queries have on the servers you connect it to;
+      - every remediation or other change you approve, and its results;
+      - keeping current, tested backups of your databases and systems.
+   d) The Licensor provides no support, maintenance or service-level
+      commitment for the Software.
+   e) You agree that the Licensor is not responsible for any loss, damage,
+      downtime or claim arising from your use of the Software, whether in
+      test, production or commercial environments, to the maximum extent
+      permitted by applicable law.
+
+2. RESTRICTIONS
+   You may not, and may not allow others to:
+   a) copy, modify, translate or create derivative works of the Software,
+      except for copies made for backup purposes;
+   b) reverse engineer, decompile or disassemble the Software, except where
+      applicable law expressly permits this despite this restriction;
+   c) sell, rent, lease, sublicense, distribute or publish the Software, or
+      offer it as a hosted or managed service to third parties, without the
+      Licensor's prior written permission;
+   d) remove or change any copyright, trademark or other notices in the
+      Software;
+   e) use the Software to access systems or data that you are not authorized
+      to access, or in breach of any applicable law.
+
+3. OWNERSHIP
+   The Software is licensed, not sold. The Licensor keeps all rights, title
+   and interest in the Software, including all intellectual property rights.
+   "DBSage" and its logo are trademarks of the Licensor. This agreement does
+   not give you any right to use them except to identify the Software.
+
+4. THIRD-PARTY COMPONENTS
+   The Software includes or installs components from third parties, such as
+   the Microsoft .NET runtime, open-source libraries and, if you choose it,
+   Microsoft SQL Server Express LocalDB. These components are covered by their
+   own license terms, which apply to them in place of this agreement. Microsoft
+   SQL Server Express LocalDB shows its own license terms during installation.
+
+5. YOUR DATA AND PRIVACY
+   The Software runs on your own computer and stores its data in a database
+   that you choose. The Licensor does not collect, receive or have access to
+   your data, server information or usage information through the Software.
+   You are responsible for your data, for backups, and for complying with the
+   laws and policies that apply to the systems you monitor.
+
+6. CHANGES TO YOUR SYSTEMS
+   The Software reads monitoring information. Features that change a database
+   or server (for example, remediation actions) run only after a user
+   approves them. You are solely responsible for reviewing and approving any
+   such action, and for its results.
+
+7. UPDATES
+   The Licensor may release updates but has no obligation to do so. Updates
+   are covered by this agreement unless they come with their own terms.
+
+8. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF
+   ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY AND
+   NON-INFRINGEMENT. THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL BE
+   ERROR-FREE OR UNINTERRUPTED, OR THAT ITS ALERTS, ANALYSIS OR
+   RECOMMENDATIONS (INCLUDING THOSE FROM ITS BUILT-IN AI ENGINE) WILL BE
+   COMPLETE OR CORRECT. RECOMMENDATIONS ARE GUIDANCE ONLY AND DO NOT REPLACE
+   THE JUDGEMENT OF A QUALIFIED DATABASE ADMINISTRATOR. THE SOFTWARE IS A
+   PREVIEW RELEASE AND YOU ASSUME THE ENTIRE RISK AS TO ITS QUALITY,
+   PERFORMANCE AND RESULTS.
+
+9. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
+   LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR
+   PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE, BUSINESS OR
+   GOODWILL, OR FOR DOWNTIME, ARISING OUT OF OR RELATED TO THE USE OF OR
+   INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGES. THE LICENSOR'S TOTAL LIABILITY UNDER THIS AGREEMENT WILL NOT
+   EXCEED THE AMOUNT YOU PAID FOR THE SOFTWARE, IF ANY.
+   Some jurisdictions do not allow certain exclusions or limitations, so some
+   of the above may not apply to you. In that case they apply to the fullest
+   extent allowed.
+
+10. TERMINATION
+    This agreement is effective until terminated. It ends automatically if
+    you fail to comply with any of its terms. When it ends, you must stop
+    using the Software and uninstall it. Sections 1A, 3, 5, 6, 8, 9 and 11 continue
+    to apply after termination.
+
+11. GENERAL
+    a) Export: You agree to comply with all export and sanctions laws that
+       apply to your use of the Software.
+    b) Severability: If any part of this agreement is held invalid or
+       unenforceable, the rest remains in full effect.
+    c) Entire agreement: This is the entire agreement between you and the
+       Licensor about the Software and replaces any earlier understanding.
+    d) Governing law: This agreement is governed by the laws of the
+       jurisdiction where the Licensor is established, without regard to its
+       conflict-of-law rules, except where the law of your country of
+       residence requires otherwise.
+    e) Changes: The Licensor may publish a new version of this agreement with
+       a later release. The version included with the release you install
+       applies to that release.
+
+12. CONTACT
+    Questions about this agreement can be raised through the Software's
+    official GitHub repository.
